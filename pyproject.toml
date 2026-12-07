@@ -13,6 +13,7 @@ dependencies = [
     "kagglehub>=1.0.3",
     "keras>=3.14.1",
     "nbformat>=5.10.4",
+    "nltk>=3.10.4",
     "onnxconverter-common>=1.16.0",
     "onnxruntime>=1.32.0",
     "onnxscript>=0.7.2",
